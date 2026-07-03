@@ -1,12 +1,12 @@
 # Enterprise Sales Performance & Regional Insights Pipeline
-🚀 **An End-to-End Analytics Solution Bridging Database Architecture & Visual Storytelling**
+**An End-to-End Analytics Solution Bridging Database Architecture & Visual Storytelling**
 
-## 📊 Project Overview
+## Project Overview
 This repository contains an industry-grade, two-page executive analytics dashboard engineered to bridge transactional data records with high-impact business intelligence. The pipeline structures and aggregates operational data to deliver clean performance visibility for C-suite executives and regional operational managers.
 
 ---
 
-## 📸 Dashboard Preview
+## Dashboard Preview
 
 ### 📱 Page 1: Executive Sales Performance (The "What")
 *Focuses on macro-level operational success metrics, product ranking distribution, and revenue generation.*
@@ -44,7 +44,7 @@ To support deeper operational decision-making beyond macro monitoring, this proj
 
 ---
 
-## 🧠 Core Engineering Highlights
+## Core Engineering Highlights
 1. **Bidirectional Relationship Modeling:** Configured complex semantic relationships (`1:*`) with multi-directional cross-filtering to ensure charts and KPI cards interact flawlessly.
 2. **Synchronized Cross-Page Filters:** Implemented global state and category sync slicers, allowing seamless analytical deep dives across independent reporting canvases.
 3. **Data Density Optimization:** Replaced repetitive charting components with high-density data matrices featuring conditional data bars to display multi-metric variables inside clean layout footprints.
