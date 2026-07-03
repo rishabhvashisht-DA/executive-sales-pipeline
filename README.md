@@ -18,14 +18,14 @@ This repository contains an industry-grade, two-page executive analytics dashboa
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 * **Data Processing Layer:** SQL Notepad Data Aggregations (Ad-Hoc Query Inquiries)
 * **Modeling & BI Layer:** Power BI Desktop (Star Schema Semantic Modeling, Multi-Page Layout Architecture)
 * **Interactive UI/UX Features:** Native Dark Mode Canvas Theme, Cross-Page Synchronized Slicers, Matrix Hierarchy Drill-Downs
 
 ---
 
-## 🎯 Analytical Depth: Ad-Hoc Business Requests Answered
+## Analytical Depth: Ad-Hoc Business Requests Answered
 To support deeper operational decision-making beyond macro monitoring, this project tracks 12 core performance matrices across product lines, customer behavior, and regional stability. These datasets were independently extracted to solve targeted executive inquiries without cluttering the main dashboard dashboard UI:
 
 ### 📦 Product & Trend Analysis
